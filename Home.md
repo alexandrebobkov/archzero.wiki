@@ -16,3 +16,8 @@ MicroSDHC 2GB SD card
 ADATA Premier SP550 SSD 120GB
 
 ## Configurations
+### Installed Software
+Samba
+vnstat
+lighttpd
+git
