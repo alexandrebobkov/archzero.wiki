@@ -1,7 +1,7 @@
 # ArchZero
 
 ## Hardware Used
-### Power Supply
+### Power Supply  
 80W Switching power supply Power Man (Model IP-AD80A7-2)  
 72W: +3.3V 7.0A; +5V 5.0A; +5Vsb 1.5A  
 11W: +12V 6.0A; -12V 0.3A;
