@@ -1,5 +1,5 @@
 # ArchZero
-
+![logo](https://github.com/alexandrebobkov/archzero/blob/master/img/logo.png)
 ## Hardware Used
 ### Power Supply  
 80W Switching power supply Power Man (Model IP-AD80A7-2)  
