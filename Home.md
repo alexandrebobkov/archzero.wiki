@@ -17,7 +17,7 @@ ADATA Premier SP550 SSD 120GB
 
 ## Configurations
 ### Installed Software
-Samba
-vnstat
-lighttpd
-git
+* Samba
+* vnstat
+* lighttpd
+* git
